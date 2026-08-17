@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@clean-link-kit/core": "0.1.0",
-    "vite": "^6.1.0"
+    "vite": "^8.2.1"
   },
   "devDependencies": {
     "@types/chrome": "^0.2.5",
